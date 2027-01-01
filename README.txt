@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep all files and the assets folder together. Each page is independent HTML; styles.css controls the shared design. No JavaScript or server is required. Existing content and placeholders are retained.
